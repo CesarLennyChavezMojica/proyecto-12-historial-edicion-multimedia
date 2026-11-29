@@ -7,7 +7,7 @@ Sistema en **C# Windows Forms** para gestionar el historial reversible de comand
 * Álvaro Vadhir Santos Fierro
 
 ## Documentación
-* [Diseño Preliminar](Docs/Diseño_Preliminar.md)
+* [Diseño Preliminar](docs/Diseño_Preliminar.md)
 
 ## Bitácora de avance
 * **Día 1:** Creación del repositorio, estructura inicial, `Docs/Diseño_Preliminar.md` y actualización del `README.md`.
