@@ -5,6 +5,7 @@ Sistema en **C# Windows Forms** para gestionar el historial reversible de comand
 ## Integrantes
 * Cesar Lenny Chavez Mojica
 * Álvaro Vadhir Santos Fierro
+* Aaron Olea Casimiro 
 
 ## Documentación
 * [Diseño Preliminar](docs/Diseño_Preliminar.md)
